@@ -1,0 +1,20 @@
+{
+  "name": "python_toon",
+  "package": "python-toon",
+  "version": "1.0.0",
+  "title": "مكتبة python_toon — مكتبة toon للغة APL للغة APL",
+  "description": "مكتبة toon للغة APL. كلمات عربية للغة APL تلف حزمة toon.",
+  "entry": "python_toon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-toon"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_toon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_toon"
+}
